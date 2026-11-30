@@ -22,7 +22,9 @@ spec:
           valueFrom:
             secretKeyRef:
               name: api-validation-secret
-              key: TOKEN        
+              key: TOKEN
+        - name: ARTIFACT_NAME
+          value: docker.io/opsmx11/dev-buildme-demo
         - name: ARTIFACT_TAG
           value: "10-nocritical"
         command:
